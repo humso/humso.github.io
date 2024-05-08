@@ -1,0 +1,58 @@
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    margin-top: 0;
+    line-height: var(--header-line-height);
+    letter-spacing: -.02em
+}
+
+h1 {
+    margin-bottom: calc(var(--base-spacing) * 1.5);
+    font-size: var(--large-font-size);
+}
+
+h2 {
+    margin-bottom: var(--base-spacing);
+    font-size: var(--medium-font-size);
+}
+
+h3 {
+    margin-bottom: calc(var(--base-spacing)/1.5);
+    font-size: var(--smedium-font-size);
+}
+
+h4 {
+    margin-bottom: calc(var(--base-spacing)/2);
+    font-size: var(--base-font-size)
+}
+
+h5 {
+    margin-bottom: calc(var(--base-spacing)/2.5);
+    font-size: var(--small-font-size)
+}
+
+h6 {
+    margin-bottom: calc(var(--base-spacing)/3);
+    font-size: var(--xsmall-font-size)
+}
+
+p {
+    margin: 0 0 var(--base-spacing);
+}
+
+blockquote {
+    padding: calc(var(--base-spacing) * 2) 0;
+    margin: 0
+}
+
+blockquote p {
+    font-size: var(--medium-font-size)
+}
+
+blockquote cite {
+    font-style: normal;
+    font-size: var(--small-font-size)
+}

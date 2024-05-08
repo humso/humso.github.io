@@ -1,0 +1,20 @@
+@font-face {
+    font-family: ibm plex sans;
+    src: local("IBM Plex Sans Regular"), url(/fonts/IBMPlexSans-Regular-Subset.woff2)format("woff2"), url(/fonts/IBMPlexSans-Regular-Subset.woff)format("woff");
+    font-weight: 400;
+    font-display: swap
+}
+
+@font-face {
+    font-family: ibm plex sans;
+    src: local("IBM Plex Sans Bold"), url(/fonts/IBMPlexSans-Bold-Subset.woff2)format("woff2"), url(/fonts/IBMPlexSans-Bold-Subset.woff)format("woff");
+    font-weight: 700;
+    font-display: swap
+}
+
+@font-face {
+    font-family: ibm plex mono;
+    src: local("IBM Plex Mono"), url(/fonts/IBMPlexMono-Regular-Subset.woff2)format("woff2"), url(/fonts/IBMPlexMono-Regular-Subset.woff)format("woff");
+    font-weight: 400;
+    font-display: swap
+}
